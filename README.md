@@ -1,15 +1,19 @@
 ## About Me
 
-I bring a rare combination of accounting expertise and emerging data science skills. After years spent auditing systems, managing teams, improving processes, and ensuring data accuracy, I’m now applying that foundation to Python, SQL, and business analytics.
+I'm a CPA, CIA, and data science graduate with a background in financial analysis, auditing, business operations, and process improvement.
 
-I am planning projects to highlight my transition into analytics engineering. Focusing on ETL pipelines, data cleaning, and automated reporting built for reliability and scale.
+I combine financial expertise with SQL, Python, Power BI, and data analytics to investigate complex problems, improve data quality, automate reporting, and translate information into actionable business insights.
+
+My projects demonstrate practical applications of data engineering and analytics, including ETL pipelines, data transformation, validation, and reporting automation.
+
+I'm particularly interested in opportunities that combine business problem-solving, analytics, and technology to improve decision-making and operational performance.
 
 ## Projects
 [Financial Transaction ETL Pipeline](https://github.com/DataJustine/Financial-Transaction-ETL)
 
 ## Certifications
-- Master's Degree Data Science
-- Bachelor's Degree Major in Accounting
+- Master Degree Data Science
+- Bachelor Degree Major in Accounting
 - CPA and CIA
 
 ## Contact Information
